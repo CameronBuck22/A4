@@ -1,14 +1,14 @@
-#ifndef BST_H
-#define BST_H
+#ifndef RESERVE_H
+#define RESERVE_H
 
-typedef struct Node {
+struct Node {
     int time;
     int size;
-    struct Node* left;
-    struct Node* right;
-} Node;
+    Node* left;
+    Node* right;
+};
 
-// Function declarations
+// Functions
 Node* insert(Node* root, int t);
 int checkConflict(Node* root, int t);
 int countPlanes(Node* root, int t);
